@@ -1,0 +1,5 @@
+Plik: dane/zad1/remis.txt
+Liczba linii: 2
+Liczba słów: 5
+Liczba znaków: 32
+Najdłuższe słowo: abcdefghij
